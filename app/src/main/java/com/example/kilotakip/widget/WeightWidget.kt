@@ -1,6 +1,7 @@
 package com.example.kilotakip.widget
 
 import android.content.Context
+import android.content.Intent
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.glance.GlanceId
@@ -9,7 +10,7 @@ import androidx.glance.GlanceTheme
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
-import androidx.glance.appwidget.actionStartActivity
+import androidx.glance.appwidget.action.actionStartActivity
 import androidx.glance.appwidget.provideContent
 import androidx.glance.background
 import androidx.glance.layout.Alignment
@@ -43,7 +44,7 @@ class WeightWidget : GlanceAppWidget() {
                         .fillMaxSize()
                         .background(GlanceTheme.colors.widgetBackground)
                         .padding(12.dp)
-                        .clickable(actionStartActivity<MainActivity>()),
+                        .clickable(actionStartActivity(Intent(context, MainActivity::class.java))),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Text(
