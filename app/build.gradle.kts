@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "com.example.kilotakip"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.example.kilotakip"
         minSdk = 28
