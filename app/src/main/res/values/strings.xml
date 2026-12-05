@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Kilo Takip</string>
+    <string name="widget_desc">Güncel kilonuz ve hedefe kalan</string>
+    <string name="intake_widget_desc">Günlük kalori, protein ve su hedefi</string>
+</resources>
